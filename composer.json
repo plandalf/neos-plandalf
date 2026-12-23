@@ -1,0 +1,16 @@
+{
+    "name": "plandalf/neos-plandalf",
+    "description": "Buy buttons, inline Checkouts and Deadline timers for Neos CMS",
+    "type": "neos-package",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": "^8.4",
+        "neos/neos": "~9.2.0"
+    },
+    "autoload": {
+        "psr-4": {"Plandalf\\Neos\\": "Classes/"}
+    },
+    "extra": {
+        "neos": {"package-key": "Plandalf.Neos"}
+    }
+}

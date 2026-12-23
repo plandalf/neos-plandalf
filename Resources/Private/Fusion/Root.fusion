@@ -1,0 +1,15 @@
+prototype(Plandalf.Neos:BuyButton) < prototype(Neos.Neos:ContentComponent) {
+    renderer = ${Plandalf.element('checkout', node, Configuration.setting('Plandalf.Neos'), renderingMode.isEdit || renderingMode.isPreview)}
+}
+
+prototype(Plandalf.Neos:InlineCheckout) < prototype(Neos.Neos:ContentComponent) {
+    renderer = ${Plandalf.element('embed', node, Configuration.setting('Plandalf.Neos'), renderingMode.isEdit || renderingMode.isPreview)}
+}
+
+prototype(Plandalf.Neos:DeadlineTimer) < prototype(Neos.Neos:ContentComponent) {
+    renderer = ${Plandalf.element('timer', node, Configuration.setting('Plandalf.Neos'), renderingMode.isEdit || renderingMode.isPreview)}
+}
+
+prototype(Neos.Neos:Page) {
+    @process.plandalf = ${Plandalf.page(value, Configuration.setting('Plandalf.Neos'), renderingMode.isEdit || renderingMode.isPreview)}
+}

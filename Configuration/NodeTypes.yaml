@@ -1,0 +1,223 @@
+'Plandalf.Neos:BuyButton':
+  superTypes:
+    'Neos.Neos:Content': true
+  ui:
+    label: Buy button
+    icon: shopping-cart
+    group: plandalf
+    help:
+      message: "Open a Checkout when a visitor clicks the button."
+    inspector:
+      groups:
+        plandalf:
+          label: Plandalf
+  properties:
+    link:
+      type: string
+      defaultValue: ''
+      ui:
+        label: Checkout link
+        reloadIfChanged: true
+        help:
+          message: "Paste a link or enter a slug. A link uses the final path segment."
+        inspector:
+          group: plandalf
+          position: 10
+    label:
+      type: string
+      defaultValue: 'Buy now'
+      ui:
+        label: Button text
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 20
+    frame:
+      type: string
+      defaultValue: 'modal'
+      ui:
+        label: Opens as
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 30
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'modal':
+                label: 'Centred box'
+              'slideout':
+                label: 'Panel from the side'
+              'bottom':
+                label: 'Sheet from the bottom'
+              'fullscreen':
+                label: 'Full screen'
+    size:
+      type: string
+      defaultValue: 'standard'
+      ui:
+        label: Checkout size
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 40
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'standard':
+                label: 'Standard'
+              'compact':
+                label: 'Compact'
+              'wide':
+                label: 'Wide'
+              'fullscreen':
+                label: 'Full screen'
+    align:
+      type: string
+      defaultValue: 'left'
+      ui:
+        label: Alignment
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 50
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'left':
+                label: 'Left'
+              'center':
+                label: 'Centre'
+              'right':
+                label: 'Right'
+    class:
+      type: string
+      defaultValue: 'btn btn-primary'
+      ui:
+        label: CSS class
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 60
+    timer:
+      type: string
+      defaultValue: ''
+      ui:
+        label: Timer slug
+        reloadIfChanged: true
+        help:
+          message: "Optional. Deadline timers need your shop's own host."
+        inspector:
+          group: plandalf
+          position: 70
+    mode:
+      type: string
+      defaultValue: 'default'
+      ui:
+        label: Mode
+        reloadIfChanged: true
+        help:
+          message: "Add your site's address in Plandalf under Settings > Advanced > Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test."
+        inspector:
+          group: plandalf
+          position: 80
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'default':
+                label: 'Site default'
+              'live':
+                label: 'Live'
+              'test':
+                label: 'Test'
+
+'Plandalf.Neos:InlineCheckout':
+  superTypes:
+    'Neos.Neos:Content': true
+  ui:
+    label: Inline Checkout
+    icon: credit-card
+    group: plandalf
+    help:
+      message: "Show a Checkout in the page."
+    inspector:
+      groups:
+        plandalf:
+          label: Plandalf
+  properties:
+    link:
+      type: string
+      defaultValue: ''
+      ui:
+        label: Checkout link
+        reloadIfChanged: true
+        help:
+          message: "Paste a link or enter a slug. A link uses the final path segment."
+        inspector:
+          group: plandalf
+          position: 10
+    mode:
+      type: string
+      defaultValue: 'default'
+      ui:
+        label: Mode
+        reloadIfChanged: true
+        help:
+          message: "Add your site's address in Plandalf under Settings > Advanced > Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test."
+        inspector:
+          group: plandalf
+          position: 20
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'default':
+                label: 'Site default'
+              'live':
+                label: 'Live'
+              'test':
+                label: 'Test'
+
+'Plandalf.Neos:DeadlineTimer':
+  superTypes:
+    'Neos.Neos:Content': true
+  ui:
+    label: Deadline timer
+    icon: clock
+    group: plandalf
+    help:
+      message: "Show a countdown to a deadline."
+    inspector:
+      groups:
+        plandalf:
+          label: Plandalf
+  properties:
+    timer:
+      type: string
+      defaultValue: ''
+      ui:
+        label: Timer slug
+        reloadIfChanged: true
+        help:
+          message: "Deadline timers need your shop's own host."
+        inspector:
+          group: plandalf
+          position: 10
+    frame:
+      type: string
+      defaultValue: 'inline'
+      ui:
+        label: Shows as
+        reloadIfChanged: true
+        inspector:
+          group: plandalf
+          position: 20
+          editor: 'Neos.Neos/Inspector/Editors/SelectBoxEditor'
+          editorOptions:
+            values:
+              'inline':
+                label: 'In the page'
+              'bar':
+                label: 'Floating bar'
+              'banner':
+                label: 'Strip at the top of the page'
+

@@ -1,0 +1,19 @@
+Plandalf:
+  Neos:
+    host: admin.plandalf.dev
+    mode: live
+    loadOnEveryPage: false
+
+Neos:
+  Neos:
+    fusion:
+      autoInclude:
+        Plandalf.Neos: true
+    nodeTypes:
+      groups:
+        plandalf:
+          label: Plandalf
+          position: end 300
+  Fusion:
+    defaultContext:
+      Plandalf: 'Plandalf\Neos\CheckoutHelper'
